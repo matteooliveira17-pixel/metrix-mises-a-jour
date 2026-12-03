@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.32",
-  "file": "Metrix-mise-a-jour-3.32.cmd",
-  "windows": "Metrix-mise-a-jour-3.32.zip",
-  "notes": "Ruban : Symboles, Dessin et Texte réunis dans le groupe Annoter.",
-  "date": "2026-11-20"
+  "version": "3.33",
+  "file": "Metrix-mise-a-jour-3.33.cmd",
+  "windows": "Metrix-mise-a-jour-3.33.zip",
+  "notes": "Nouveau : « Pivoter à gauche / à droite » (onglet Accueil, Affichage) pour tourner la page d'un quart de tour. Les métrés déjà tracés tournent avec le plan.",
+  "date": "2026-12-03"
 }
