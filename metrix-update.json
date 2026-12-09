@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.33",
-  "file": "Metrix-mise-a-jour-3.33.cmd",
-  "windows": "Metrix-mise-a-jour-3.33.zip",
-  "notes": "Nouveau : « Pivoter à gauche / à droite » (onglet Accueil, Affichage) pour tourner la page d'un quart de tour. Les métrés déjà tracés tournent avec le plan.",
-  "date": "2026-12-03"
+  "version": "3.34",
+  "file": "Metrix-mise-a-jour-3.34.cmd",
+  "windows": "Metrix-mise-a-jour-3.34.zip",
+  "notes": "Correction : écart entre la souris et le trait quand la fenêtre passe d'un écran à l'autre (écran du Mac / écran externe). Le plan se redessine à la bonne échelle.",
+  "date": "2026-12-09"
 }
