@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.46",
-  "file": "Metrix-mise-a-jour-3.46.cmd",
-  "windows": "Metrix-mise-a-jour-3.46.zip",
-  "notes": "Le plan ne peut plus être déplacé hors de la fenêtre : plus de grande zone vide, il reste centré quand il est plus petit que la fenêtre.",
+  "version": "3.47",
+  "file": "Metrix-mise-a-jour-3.47.cmd",
+  "windows": "Metrix-mise-a-jour-3.47.zip",
+  "notes": "Enregistrement en PDF : légende avec le résumé des métrés (couleur, nom, quantité, totaux), à placer à la souris et à agrandir ou réduire avant l'enregistrement.",
   "date": "2026-12-15"
 }
