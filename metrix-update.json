@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.38",
-  "file": "Metrix-mise-a-jour-3.38.cmd",
-  "windows": "Metrix-mise-a-jour-3.38.zip",
-  "notes": "Multiplicateur sur les vides : tracez une fenêtre une seule fois et indiquez combien il y en a (panneau Propriétés, section Vides).",
+  "version": "3.39",
+  "file": "Metrix-mise-a-jour-3.39.cmd",
+  "windows": "Metrix-mise-a-jour-3.39.zip",
+  "notes": "Fenêtre de chargement à l'ouverture d'un projet : nom du plan en cours et avancement (ex. 3 / 11).",
   "date": "2026-12-15"
 }
