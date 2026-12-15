@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.36",
-  "file": "Metrix-mise-a-jour-3.36.cmd",
-  "windows": "Metrix-mise-a-jour-3.36.zip",
-  "notes": "Cases à cocher pour masquer des métrés sur le plan, et choix des métrés à mettre dans le PDF enregistré.",
+  "version": "3.37",
+  "file": "Metrix-mise-a-jour-3.37.cmd",
+  "windows": "Metrix-mise-a-jour-3.37.zip",
+  "notes": "Fermer le projet : Métrix demande s'il faut l'enregistrer ; Annuler laisse le projet ouvert, et fermer sans enregistrer demande une confirmation.",
   "date": "2026-12-15"
 }
