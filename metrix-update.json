@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.45",
-  "file": "Metrix-mise-a-jour-3.45.cmd",
-  "windows": "Metrix-mise-a-jour-3.45.zip",
-  "notes": "Déplacement du plan bien plus fluide en vue d'ensemble : copies réduites du plan et un seul dessin par image affichée.",
+  "version": "3.46",
+  "file": "Metrix-mise-a-jour-3.46.cmd",
+  "windows": "Metrix-mise-a-jour-3.46.zip",
+  "notes": "Le plan ne peut plus être déplacé hors de la fenêtre : plus de grande zone vide, il reste centré quand il est plus petit que la fenêtre.",
   "date": "2026-12-15"
 }
