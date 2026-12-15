@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.40",
-  "file": "Metrix-mise-a-jour-3.40.cmd",
-  "windows": "Metrix-mise-a-jour-3.40.zip",
-  "notes": "Paramètres → Apparence : liste des groupes de l'onglet Accueil, à cocher ou décocher pour les retirer complètement du ruban.",
+  "version": "3.41",
+  "file": "Metrix-mise-a-jour-3.41.cmd",
+  "windows": "Metrix-mise-a-jour-3.41.zip",
+  "notes": "Un nouveau projet part de zéro : les métrés d'un autre projet fait avec les mêmes PDF ne réapparaissent plus.",
   "date": "2026-12-15"
 }
