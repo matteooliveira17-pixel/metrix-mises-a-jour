@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.43",
-  "file": "Metrix-mise-a-jour-3.43.cmd",
-  "windows": "Metrix-mise-a-jour-3.43.zip",
-  "notes": "Après avoir déplacé le plan en appuyant sur la molette, le clic suivant est pris tout de suite. Dézoom limité à 80 % de la taille ajustée à la fenêtre.",
+  "version": "3.44",
+  "file": "Metrix-mise-a-jour-3.44.cmd",
+  "windows": "Metrix-mise-a-jour-3.44.zip",
+  "notes": "Touche Tab pendant un métré : annule le dernier point posé.",
   "date": "2026-12-15"
 }
