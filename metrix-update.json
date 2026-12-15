@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.34",
-  "file": "Metrix-mise-a-jour-3.34.cmd",
-  "windows": "Metrix-mise-a-jour-3.34.zip",
-  "notes": "Correction : écart entre la souris et le trait quand la fenêtre passe d'un écran à l'autre (écran du Mac / écran externe). Le plan se redessine à la bonne échelle.",
-  "date": "2026-12-09"
+  "version": "3.35",
+  "file": "Metrix-mise-a-jour-3.35.cmd",
+  "windows": "Metrix-mise-a-jour-3.35.zip",
+  "notes": "Nouveau : en projet, renommez vos plans depuis « Plans du projet » (bouton ✎ ou double-clic sur le nom). Le projet est enregistré aussitôt.",
+  "date": "2026-12-15"
 }
