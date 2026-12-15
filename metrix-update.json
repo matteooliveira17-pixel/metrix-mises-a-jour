@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.41",
-  "file": "Metrix-mise-a-jour-3.41.cmd",
-  "windows": "Metrix-mise-a-jour-3.41.zip",
-  "notes": "Un nouveau projet part de zéro : les métrés d'un autre projet fait avec les mêmes PDF ne réapparaissent plus.",
+  "version": "3.42",
+  "file": "Metrix-mise-a-jour-3.42.cmd",
+  "windows": "Metrix-mise-a-jour-3.42.zip",
+  "notes": "Dézoom limité : le plan garde au moins la moitié de sa taille « ajustée à la fenêtre » et reste centré.",
   "date": "2026-12-15"
 }
