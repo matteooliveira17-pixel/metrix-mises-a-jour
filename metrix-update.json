@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.44",
-  "file": "Metrix-mise-a-jour-3.44.cmd",
-  "windows": "Metrix-mise-a-jour-3.44.zip",
-  "notes": "Touche Tab pendant un métré : annule le dernier point posé.",
+  "version": "3.45",
+  "file": "Metrix-mise-a-jour-3.45.cmd",
+  "windows": "Metrix-mise-a-jour-3.45.zip",
+  "notes": "Déplacement du plan bien plus fluide en vue d'ensemble : copies réduites du plan et un seul dessin par image affichée.",
   "date": "2026-12-15"
 }
