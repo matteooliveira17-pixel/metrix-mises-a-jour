@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.35",
-  "file": "Metrix-mise-a-jour-3.35.cmd",
-  "windows": "Metrix-mise-a-jour-3.35.zip",
-  "notes": "Nouveau : en projet, renommez vos plans depuis « Plans du projet » (bouton ✎ ou double-clic sur le nom). Le projet est enregistré aussitôt.",
+  "version": "3.36",
+  "file": "Metrix-mise-a-jour-3.36.cmd",
+  "windows": "Metrix-mise-a-jour-3.36.zip",
+  "notes": "Cases à cocher pour masquer des métrés sur le plan, et choix des métrés à mettre dans le PDF enregistré.",
   "date": "2026-12-15"
 }
