@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.53",
-  "file": "Metrix-mise-a-jour-3.53.cmd",
-  "windows": "Metrix-mise-a-jour-3.53.zip",
-  "notes": "Groupes : Déplier et Autres plans sur la même ligne.",
+  "version": "3.54",
+  "file": "Metrix-mise-a-jour-3.54.cmd",
+  "windows": "Metrix-mise-a-jour-3.54.zip",
+  "notes": "Nouvel outil Vide longueur (J) : déduire une porte, un passage d'une longueur, avec multiplicateur et vide pour plein en mètres.",
   "date": "2026-12-16"
 }
