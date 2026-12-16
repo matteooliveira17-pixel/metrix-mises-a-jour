@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.50",
-  "file": "Metrix-mise-a-jour-3.50.cmd",
-  "windows": "Metrix-mise-a-jour-3.50.zip",
-  "notes": "Case « Autres plans » dans la liste Groupes : affiche les métrés des plans choisis.",
+  "version": "3.51",
+  "file": "Metrix-mise-a-jour-3.51.cmd",
+  "windows": "Metrix-mise-a-jour-3.51.zip",
+  "notes": "Autres plans : un clic sur un métré le prolonge sur le plan en cours (quantités additionnées) ; double-clic pour aller sur son plan.",
   "date": "2026-12-16"
 }
