@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.56",
-  "file": "Metrix-mise-a-jour-3.56.cmd",
-  "windows": "Metrix-mise-a-jour-3.56.zip",
-  "notes": "Nouveau style des Paramètres avec les emojis d'Apple (l'ancien reste disponible : Apparence → Style des Paramètres).",
+  "version": "3.57",
+  "file": "Metrix-mise-a-jour-3.57.cmd",
+  "windows": "Metrix-mise-a-jour-3.57.zip",
+  "notes": "Raccourcis clavier modifiables (clic sur la touche puis nouvelle touche). Anciennes icônes pour Apparence, Mise à jour et Revit.",
   "date": "2026-12-16"
 }
