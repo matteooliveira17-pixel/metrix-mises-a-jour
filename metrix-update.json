@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.51",
-  "file": "Metrix-mise-a-jour-3.51.cmd",
-  "windows": "Metrix-mise-a-jour-3.51.zip",
-  "notes": "Autres plans : un clic sur un métré le prolonge sur le plan en cours (quantités additionnées) ; double-clic pour aller sur son plan.",
+  "version": "3.52",
+  "file": "Metrix-mise-a-jour-3.52.cmd",
+  "windows": "Metrix-mise-a-jour-3.52.zip",
+  "notes": "Métrés prolongés : total de tous les plans (Σ) dans la liste Groupes et le Récapitulatif.",
   "date": "2026-12-16"
 }
