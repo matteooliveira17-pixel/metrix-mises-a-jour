@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.48",
-  "file": "Metrix-mise-a-jour-3.48.cmd",
-  "windows": "Metrix-mise-a-jour-3.48.zip",
-  "notes": "Paramètres → Historique du projet : versions automatiques du projet (enregistrement, ouverture, fermeture, toutes les 3 minutes) et retour à une version précédente.",
+  "version": "3.49",
+  "file": "Metrix-mise-a-jour-3.49.cmd",
+  "windows": "Metrix-mise-a-jour-3.49.zip",
+  "notes": "Prolonger un métré sur un autre plan du projet (bouton dans les propriétés) avec le total de tous les plans.",
   "date": "2026-12-16"
 }
