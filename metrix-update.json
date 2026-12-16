@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.49",
-  "file": "Metrix-mise-a-jour-3.49.cmd",
-  "windows": "Metrix-mise-a-jour-3.49.zip",
-  "notes": "Prolonger un métré sur un autre plan du projet (bouton dans les propriétés) avec le total de tous les plans.",
+  "version": "3.50",
+  "file": "Metrix-mise-a-jour-3.50.cmd",
+  "windows": "Metrix-mise-a-jour-3.50.zip",
+  "notes": "Case « Autres plans » dans la liste Groupes : affiche les métrés des plans choisis.",
   "date": "2026-12-16"
 }
