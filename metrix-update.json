@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.47",
-  "file": "Metrix-mise-a-jour-3.47.cmd",
-  "windows": "Metrix-mise-a-jour-3.47.zip",
-  "notes": "Enregistrement en PDF : légende avec le résumé des métrés (couleur, nom, quantité, totaux), à placer à la souris et à agrandir ou réduire avant l'enregistrement.",
-  "date": "2026-12-15"
+  "version": "3.48",
+  "file": "Metrix-mise-a-jour-3.48.cmd",
+  "windows": "Metrix-mise-a-jour-3.48.zip",
+  "notes": "Paramètres → Historique du projet : versions automatiques du projet (enregistrement, ouverture, fermeture, toutes les 3 minutes) et retour à une version précédente.",
+  "date": "2026-12-16"
 }
