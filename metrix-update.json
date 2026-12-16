@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.57",
-  "file": "Metrix-mise-a-jour-3.57.cmd",
-  "windows": "Metrix-mise-a-jour-3.57.zip",
-  "notes": "Raccourcis clavier modifiables (clic sur la touche puis nouvelle touche). Anciennes icônes pour Apparence, Mise à jour et Revit.",
+  "version": "3.58",
+  "file": "Metrix-mise-a-jour-3.58.cmd",
+  "windows": "Metrix-mise-a-jour-3.58.zip",
+  "notes": "Raccourcis clavier : onglets ＋ Ajouter (actions sans raccourci) et Supprimer.",
   "date": "2026-12-16"
 }
