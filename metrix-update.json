@@ -1,8 +1,8 @@
 {
   "app": "Métrix",
-  "version": "3.54",
-  "file": "Metrix-mise-a-jour-3.54.cmd",
-  "windows": "Metrix-mise-a-jour-3.54.zip",
-  "notes": "Nouvel outil Vide longueur (J) : déduire une porte, un passage d'une longueur, avec multiplicateur et vide pour plein en mètres.",
+  "version": "3.55",
+  "file": "Metrix-mise-a-jour-3.55.cmd",
+  "windows": "Metrix-mise-a-jour-3.55.zip",
+  "notes": "Gomme : priorité au métré sélectionné quand plusieurs métrés se superposent.",
   "date": "2026-12-16"
 }
